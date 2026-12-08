@@ -70,7 +70,7 @@ function App() {
         <button className="mobile-toggle" aria-label="Toggle navigation" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button>
         <nav className={menuOpen ? "nav nav-open" : "nav"}>
           {navItems.map(item => <a key={item} href={`#${item.toLowerCase()}`} onClick={closeMenu}>{item}</a>)}
-          <a className="nav-cta" href="/Sivani-J-Biju-Resume.pdf" download>Resume <Download size={15} /></a>
+          <a className="nav-cta" href={`${import.meta.env.BASE_URL}Sivani-J-Biju-Resume.pdf`} download>Resume <Download size={15} /></a>
         </nav>
       </header>
 
@@ -92,7 +92,7 @@ function App() {
             </div>
           </div>
           <div className="hero-visual">
-            <div className="photo-frame"><div className="photo-topline"><span>PORTFOLIO / 2026</span><span>01 — 06</span></div><img src="/profile.jpg" alt="Portrait of Sivani J Biju" /><div className="photo-caption"><span>Curious mind.</span><span>Building forward ↗</span></div></div>
+            <div className="photo-frame"><div className="photo-topline"><span>PORTFOLIO / 2026</span><span>01 — 06</span></div><img src={`${import.meta.env.BASE_URL}profile.jpg`} alt="Portrait of Sivani J Biju" /><div className="photo-caption"><span>Curious mind.</span><span>Building forward ↗</span></div></div>
             <div className="floating-card"><span className="floating-icon"><Cloud size={19} /></span><span><strong>Cloud & DevOps</strong><small>Learning by doing</small></span></div>
             <div className="hero-index">01<span> / HELLO</span></div>
           </div>
